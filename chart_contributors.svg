@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="600" viewBox="0 0 350 600">
+  <rect width="350" height="600" fill="#0d1117" rx="8"/>
+  <text x="175" y="20" text-anchor="middle" font-size="16" fill="#e6edf3" font-weight="bold">Top 15 Contributors (Lifetime Commits)</text>
+  <text x="112" y="35" text-anchor="end" font-size="11" fill="#e6edf3">sgugger</text>
+  <rect x="120" y="25" width="210.0" height="16" rx="3" fill="#3fb950"/>
+  <text x="335.0" y="37" font-size="10" fill="#8b949e">1,860</text><text x="112" y="57" text-anchor="end" font-size="11" fill="#e6edf3">ydshieh</text>
+  <rect x="120" y="47" width="178.6" height="16" rx="3" fill="#3fb950"/>
+  <text x="303.6" y="59" font-size="10" fill="#8b949e">1,582</text><text x="112" y="79" text-anchor="end" font-size="11" fill="#e6edf3">thomwolf</text>
+  <rect x="120" y="69" width="158.3" height="16" rx="3" fill="#3fb950"/>
+  <text x="283.3" y="81" font-size="10" fill="#8b949e">1,402</text><text x="112" y="101" text-anchor="end" font-size="11" fill="#e6edf3">LysandreJik</text>
+  <rect x="120" y="91" width="155.9" height="16" rx="3" fill="#3fb950"/>
+  <text x="280.9" y="103" font-size="10" fill="#8b949e">1,381</text><text x="112" y="123" text-anchor="end" font-size="11" fill="#e6edf3">patrickvonplaten</text>
+  <rect x="120" y="113" width="112.5" height="16" rx="3" fill="#3fb950"/>
+  <text x="237.5" y="125" font-size="10" fill="#8b949e">996</text><text x="112" y="145" text-anchor="end" font-size="11" fill="#e6edf3">ArthurZucker</text>
+  <rect x="120" y="135" width="91.0" height="16" rx="3" fill="#3fb950"/>
+  <text x="216.0" y="147" font-size="10" fill="#8b949e">806</text><text x="112" y="167" text-anchor="end" font-size="11" fill="#e6edf3">gante</text>
+  <rect x="120" y="157" width="84.0" height="16" rx="3" fill="#3fb950"/>
+  <text x="209.0" y="169" font-size="10" fill="#8b949e">744</text><text x="112" y="189" text-anchor="end" font-size="11" fill="#e6edf3">stas00</text>
+  <rect x="120" y="179" width="72.9" height="16" rx="3" fill="#3fb950"/>
+  <text x="197.9" y="191" font-size="10" fill="#8b949e">646</text><text x="112" y="211" text-anchor="end" font-size="11" fill="#e6edf3">Rocketknight1</text>
+  <rect x="120" y="201" width="64.6" height="16" rx="3" fill="#3fb950"/>
+  <text x="189.6" y="213" font-size="10" fill="#8b949e">572</text><text x="112" y="233" text-anchor="end" font-size="11" fill="#e6edf3">julien-c</text>
+  <rect x="120" y="223" width="61.9" height="16" rx="3" fill="#3fb950"/>
+  <text x="186.9" y="235" font-size="10" fill="#8b949e">548</text><text x="112" y="255" text-anchor="end" font-size="11" fill="#e6edf3">amyeroberts</text>
+  <rect x="120" y="245" width="61.6" height="16" rx="3" fill="#3fb950"/>
+  <text x="186.6" y="257" font-size="10" fill="#8b949e">546</text><text x="112" y="277" text-anchor="end" font-size="11" fill="#e6edf3">stevhliu</text>
+  <rect x="120" y="267" width="56.1" height="16" rx="3" fill="#3fb950"/>
+  <text x="181.1" y="279" font-size="10" fill="#8b949e">497</text><text x="112" y="299" text-anchor="end" font-size="11" fill="#e6edf3">zucchini-nlp</text>
+  <rect x="120" y="289" width="55.7" height="16" rx="3" fill="#3fb950"/>
+  <text x="180.7" y="301" font-size="10" fill="#8b949e">493</text><text x="112" y="321" text-anchor="end" font-size="11" fill="#e6edf3">Cyrilvallez</text>
+  <rect x="120" y="311" width="51.8" height="16" rx="3" fill="#3fb950"/>
+  <text x="176.8" y="323" font-size="10" fill="#8b949e">459</text><text x="112" y="343" text-anchor="end" font-size="11" fill="#e6edf3">SunMarc</text>
+  <rect x="120" y="333" width="48.5" height="16" rx="3" fill="#3fb950"/>
+  <text x="173.5" y="345" font-size="10" fill="#8b949e">430</text>
+</svg>

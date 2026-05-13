@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+  <rect width="1000" height="400" fill="#0d1117" rx="8"/>
+  <text x="500" y="30" text-anchor="middle" font-size="18" fill="#e6edf3" font-weight="bold">📊 Weekly Commits — Transformers (Last 52 Weeks)</text>
+  <text x="500" y="50" text-anchor="middle" font-size="12" fill="#8b949e">Total: 5,123 commits · Avg: 99/wk · Peak: 196/wk</text>
+  
+  <!-- Grid -->
+  <line x1="60" y1="60" x2="60" y2="340" stroke="#21262d" stroke-width="1"/>
+  <line x1="60" y1="340" x2="940" y2="340" stroke="#21262d" stroke-width="1"/>
+  
+  <!-- Y-axis ticks -->
+  <text x="52" y="72" text-anchor="end" font-size="11" fill="#8b949e">196</text>
+  <text x="52" y="205.0" text-anchor="end" font-size="11" fill="#8b949e">98</text>
+  <text x="52" y="343" text-anchor="end" font-size="11" fill="#8b949e">0</text>
+  
+  <!-- Average line -->
+  <line x1="60" y1="199.3" x2="940" y2="199.3" stroke="#f85149" stroke-width="1" stroke-dasharray="6,4"/>
+  <text x="65" y="193.3" font-size="10" fill="#f85149">avg 99</text>
+  
+  <!-- Area fill -->
+  <polygon points="60,340 60.0,164.3 77.3,181.4 94.5,221.4 111.8,184.3 129.0,220.0 146.3,144.3 163.5,230.0 180.8,178.6 198.0,188.6 215.3,120.0 232.5,187.1 249.8,178.6 267.1,147.1 284.3,150.0 301.6,155.7 318.8,181.4 336.1,210.0 353.3,175.7 370.6,220.0 387.8,154.3 405.1,60.0 422.4,122.9 439.6,240.0 456.9,298.6 474.1,220.0 491.4,224.3 508.6,228.6 525.9,172.9 543.1,134.3 560.4,184.3 577.6,185.7 594.9,307.1 612.2,340.0 629.4,180.0 646.7,218.6 663.9,241.4 681.2,170.0 698.4,168.6 715.7,192.9 732.9,222.9 750.2,210.0 767.5,218.6 784.7,171.4 802.0,177.1 819.2,204.3 836.5,218.6 853.7,242.9 871.0,230.0 888.2,192.9 905.5,245.7 922.7,250.0 940.0,294.3 940,340" fill="url(#grad)" opacity="0.3"/>
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Line -->
+  <polyline points="60.0,164.3 77.3,181.4 94.5,221.4 111.8,184.3 129.0,220.0 146.3,144.3 163.5,230.0 180.8,178.6 198.0,188.6 215.3,120.0 232.5,187.1 249.8,178.6 267.1,147.1 284.3,150.0 301.6,155.7 318.8,181.4 336.1,210.0 353.3,175.7 370.6,220.0 387.8,154.3 405.1,60.0 422.4,122.9 439.6,240.0 456.9,298.6 474.1,220.0 491.4,224.3 508.6,228.6 525.9,172.9 543.1,134.3 560.4,184.3 577.6,185.7 594.9,307.1 612.2,340.0 629.4,180.0 646.7,218.6 663.9,241.4 681.2,170.0 698.4,168.6 715.7,192.9 732.9,222.9 750.2,210.0 767.5,218.6 784.7,171.4 802.0,177.1 819.2,204.3 836.5,218.6 853.7,242.9 871.0,230.0 888.2,192.9 905.5,245.7 922.7,250.0 940.0,294.3" fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linejoin="round"/>
+  
+  <!-- Data points -->
+  <circle cx="60.0" cy="164.3" r="2.5" fill="#58a6ff"/><circle cx="94.5" cy="221.4" r="2.5" fill="#58a6ff"/><circle cx="129.0" cy="220.0" r="2.5" fill="#58a6ff"/><circle cx="163.5" cy="230.0" r="2.5" fill="#58a6ff"/><circle cx="198.0" cy="188.6" r="2.5" fill="#58a6ff"/><circle cx="232.5" cy="187.1" r="2.5" fill="#58a6ff"/><circle cx="267.1" cy="147.1" r="2.5" fill="#58a6ff"/><circle cx="301.6" cy="155.7" r="2.5" fill="#58a6ff"/><circle cx="336.1" cy="210.0" r="2.5" fill="#58a6ff"/><circle cx="370.6" cy="220.0" r="2.5" fill="#58a6ff"/><circle cx="405.1" cy="60.0" r="2.5" fill="#58a6ff"/><circle cx="439.6" cy="240.0" r="2.5" fill="#58a6ff"/><circle cx="474.1" cy="220.0" r="2.5" fill="#58a6ff"/><circle cx="508.6" cy="228.6" r="2.5" fill="#58a6ff"/><circle cx="543.1" cy="134.3" r="2.5" fill="#58a6ff"/><circle cx="577.6" cy="185.7" r="2.5" fill="#58a6ff"/><circle cx="612.2" cy="340.0" r="2.5" fill="#58a6ff"/><circle cx="646.7" cy="218.6" r="2.5" fill="#58a6ff"/><circle cx="681.2" cy="170.0" r="2.5" fill="#58a6ff"/><circle cx="715.7" cy="192.9" r="2.5" fill="#58a6ff"/><circle cx="750.2" cy="210.0" r="2.5" fill="#58a6ff"/><circle cx="784.7" cy="171.4" r="2.5" fill="#58a6ff"/><circle cx="819.2" cy="204.3" r="2.5" fill="#58a6ff"/><circle cx="853.7" cy="242.9" r="2.5" fill="#58a6ff"/><circle cx="888.2" cy="192.9" r="2.5" fill="#58a6ff"/><circle cx="922.7" cy="250.0" r="2.5" fill="#58a6ff"/>
+  
+  <text x="60.0" y="385" text-anchor="middle" font-size="11" fill="#666">05/18</text><text x="198.0" y="385" text-anchor="middle" font-size="11" fill="#666">07/13</text><text x="336.1" y="385" text-anchor="middle" font-size="11" fill="#666">09/07</text><text x="474.1" y="385" text-anchor="middle" font-size="11" fill="#666">11/02</text><text x="612.2" y="385" text-anchor="middle" font-size="11" fill="#666">12/28</text><text x="750.2" y="385" text-anchor="middle" font-size="11" fill="#666">02/22</text><text x="888.2" y="385" text-anchor="middle" font-size="11" fill="#666">04/19</text>
+</svg>
